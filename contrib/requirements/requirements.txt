@@ -1,6 +1,6 @@
 ecdsa>=0.14
 qrcode
-protobuf>=3.12
+protobuf>=7.35.1
 dnspython<2.0
 qdarkstyle<2.9
 aiorpcx>=0.18,<0.19
