@@ -1,4 +1,4 @@
-ecdsa>=0.14
+ecdsa>=0.19.2
 qrcode
 protobuf>=3.12
 dnspython<2.0
